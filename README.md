@@ -4,7 +4,8 @@ Including DeepRFT, LoFormer and AdaRevD developed by DeepMed Lab.
 - [Model Zoo](#model-zoo)
 - [Citation](#citation)
 
-[deblurring is solved](https://deblurring.io/zh/index.html)
+Recommend link: [deblurring is solved](https://deblurring.io/zh/index.html)
+
 ## News
 2026/05/20 The paper of DGNO (DGNO: Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring) is accepted by [ICML 2026](https://openreview.net/forum?id=Og7FKaRBQA&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)).
 
