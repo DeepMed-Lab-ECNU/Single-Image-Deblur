@@ -4,6 +4,7 @@ Including DeepRFT, LoFormer and AdaRevD developed by DeepMed Lab.
 - [Model Zoo](#model-zoo)
 - [Citation](#citation)
 
+[deblurring is solved](https://deblurring.io/zh/index.html)
 ## News
 2026/05/20 The paper of DGNO (DGNO: Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring) is accepted by [ICML 2026](https://openreview.net/forum?id=Og7FKaRBQA&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)).
 
@@ -24,6 +25,8 @@ Including DeepRFT, LoFormer and AdaRevD developed by DeepMed Lab.
 | LoFormer   | LoFormer: Local Frequency Transformer for Image Deblurring [[ACM MM 2024]](https://arxiv.org/abs/2407.16993)                             | [LoFormer](https://github.com/INVOKERer/LoFormer) |
 | DGNO | DGNO: Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring [[ICML 2026]](https://openreview.net/forum?id=Og7FKaRBQA&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)) | [DDGNO](https://github.com/Duane245/DGNO) |
 | DeepRFTv3 | DeepRFTv3: Deep Residual Fourier Convolution for Unified Image Deblurring [[arXiv]](https://arxiv.org/pdf/2610.12941)  | [DeepRFTv3](https://github.com/INVOKERer/DeepRFTv3) |
+
+
 ## Citation
 ```
 @inproceedings{xintm2026UniDeblur, 
